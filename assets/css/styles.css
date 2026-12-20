@@ -1,0 +1,351 @@
+
+/* ---- general ----*/
+
+@font-face {
+     font-family: "Lexend Mega", sans-serif;
+     src: url(../fonts/Lexend_Mega.zip);
+
+     font-family: "Orbitron", sans-serif;
+     src: url(../fonts/Orbitron.zip);
+
+}
+body {
+    text-align: center;
+    font-family: "Lexend Mega", sans-serif;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+main {
+    margin-bottom: 50px;
+}
+
+#ellipses:hover {
+    opacity:0.8; 
+}
+
+.navBar a {
+    text-decoration: none;
+    color: black;
+}
+
+.navBar li {
+    list-style-type: none;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.navBar li:hover a {
+    color:dimgrey;
+    text-decoration:overline;
+}
+
+/* ---- home page ----*/
+
+.intro {
+    background: linear-gradient(180deg, #D9D9D9 0%, #FFF 100%);
+    margin-right: 200px;
+    margin-left: 200px;
+
+}
+
+.intro img {
+    position: relative;
+    z-index: 2;
+    width: 300px;
+    height: 225px;
+    border-radius: 31px;
+    padding-top: 150px;
+    padding-left: 390px;
+}
+
+.intro img:hover {
+    opacity: 0.7;
+}
+
+.intro h1 {
+    position: absolute;
+    z-index: 3;
+    right: 800px;
+    bottom: 350px;
+    text-transform:lowercase;
+    text-align: right;
+    
+}
+
+#lexText {
+    font-weight: 400;
+    font-size: 25px;
+}
+
+#orbText {
+    font-family: "Orbitron", sans-serif;
+    font-size: 48px;
+
+}
+
+.home-ellipses {
+    position:relative;
+}
+
+
+.home-ellipse-1 {
+    position: absolute;
+    z-index:1;
+    left: 300px;
+    width: 150px;
+}
+
+.home-ellipse-2 {
+    position: absolute;
+    z-index:1;
+    left: 600px;
+    bottom: 20px;
+    width: 250px;
+}
+
+.home-ellipse-3 {
+    position: absolute;
+    z-index:1;
+    right: 360px;
+    bottom: -150px;
+    width: 120px;
+}
+
+
+/* ---- about page ---- */
+
+.bioGraphy {
+    position: relative;
+    float: right;
+    margin: 40px;
+    width: 1100px;
+    height: 670px;
+    
+}
+
+.bioGraphy img {
+    position: absolute;
+    right:675px;
+    z-index: 3;
+    border-radius: 35px;
+    padding-top: 20px;
+    padding-right: 15px;
+}
+
+
+.bioText {
+    border-radius: 31px;
+    background: linear-gradient(180deg, #D9D9D9 0%, #FFF 100%);
+    position: absolute;
+    top: 50px;
+    right:250px;
+    z-index:1;
+    text-align: left;
+    padding: 2px 80px 250px 400px;
+    margin: 130px 10px 0px 30px;
+    
+}
+
+.bioText h1 {
+    position: absolute;
+    top:-70px;
+    font-family: "Orbitron", sans-serif;
+    text-transform: lowercase;
+}
+
+.about-ellipse-1 {
+    position:absolute;
+    bottom: 500px;
+    right:600px;
+    width: 150px;
+}
+
+.about-ellipse-3 {
+     position:absolute;
+    bottom: 480px;
+    right:450px;
+    width: 120px;
+}
+
+.about-ellipse-2 {
+    position:absolute;
+    bottom: 100px;
+    right:980px;
+    z-index: 2;
+    width: 200px;
+}
+
+/* ---- service page ----*/
+
+
+.serviceOffer {
+    border-radius: 60px;
+    background: linear-gradient(180deg, #D9D9D9 0%, #FFF 100%);
+    position: relative;
+    z-index: 1;
+    top:100px;
+    left:430px;
+    width: 582px;
+    height: 100px;
+}
+
+.serviceOffer h1 {
+    position: absolute;
+    top:-70px;
+    right:150px;
+    font-family: "Orbitron", sans-serif;
+    text-transform: lowercase;
+    text-align: center;
+}
+
+.serviceExam {
+    text-transform: lowercase;
+}
+
+.serviceExam li {
+    text-align: center;
+    list-style-type: none;
+    display: inline-block;
+    padding: 100px 15px 100px 0px;
+    margin: 30px;
+}
+
+
+
+/* ---- designs page ---- */ 
+
+.Heads {
+    border-radius: 30px;
+    background: linear-gradient(180deg, #D9D9D9 0%, #FFF 100%);
+    text-transform: lowercase;
+    position: relative;
+    padding: 20px;
+    text-align: center;
+}
+
+.textBox {
+    position: relative;
+    
+}
+
+.textBox p {
+    text-align: center;
+}
+
+.branding1 {
+    position: absolute;
+    top:500px;
+    left:500px;
+    z-index: 3;
+}
+
+.branding2 {
+    position: absolute;
+    top:1300px;
+    right:430px;
+    z-index: 3;
+}
+
+.dataText {
+    position: absolute;
+    top:1970px;
+    right:520px;
+    z-index: 3;
+}
+
+.spread1 {
+    position: absolute;
+    top:3550px;
+    left:420px;
+    z-index: 3;
+}
+
+#susMock {
+    position: relative;
+    right:380px;
+    z-index: 2;
+    width:800px;
+    padding-bottom: 30px;
+}
+
+#susPotChip {
+    position: absolute;
+     z-index: 1;
+    top:650px;
+    left: 600px;
+    width:750px;
+}
+
+.visual-data {
+    position: relative;
+    padding-bottom: 500px;
+}
+
+#visDat1 {
+    position: absolute;
+    top:90px;
+    right:920px;
+    z-index: 1;
+    width:500px;
+}
+
+#visDat2 {
+    position: absolute;
+    top:95px;
+    right:30px;
+    width:870px;
+    z-index: 1;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.spreads {
+    padding-top: 5px;
+    padding-bottom: 100px;
+}
+
+
+
+
+/*---- contact form ---- */
+
+.hireMe {
+    border-radius: 60px;
+    background: linear-gradient(180deg, #D9D9D9 0%, #FFF 100%);
+    position: relative;
+    z-index: -1;
+    top:90px;
+    left:430px;
+    width: 582px;
+    height: 38px;
+}
+
+.hireMe h1 {
+    position: absolute;
+    top:-70px;
+    left:150px;
+    font-family: "Orbitron", sans-serif;
+    text-transform: lowercase;
+}
+
+.ContactForm p {
+    padding-top: 50px;
+    margin-right: 500px;
+    margin-left:500px ;
+}
+
+
+footer {
+    position: fixed;
+    z-index: -1;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(180deg, #D9D9D9 100% #FFF 0%,);
+    color:black;
+    padding: 30px;
+    text-align: center;
+    font-size: 12px;
+    
+}
